@@ -3,7 +3,7 @@ Herramientas para crear, mantener, auditar y administrar archivos deb
 
 # Modo de uso
 
-## Buscar
+## Verificar permisos
 
 `deb-tools-permck archivo|carpeta`
 
@@ -11,7 +11,7 @@ Puede especificar varios archivos y varias carpetas
 
 Analiza archivos .deb en busca de problemas de permisos y genera un informe escrito.
 
-## Reparar
+## Reparar permisos
 
 `deb-tools-permfix [-i] archivo|carpeta`
 
